@@ -182,5 +182,5 @@ Output: `target/secure-login-system.war`
 ### Registration Page
 ![Registration Page](screenshots/registration.png)
 
-### User Dashboard
-![User Dashboard](screenshots/dashboard.png)
+### Login Page
+![Login Page](screenshots/login.png)
