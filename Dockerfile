@@ -9,7 +9,7 @@ COPY src ./src
 
 RUN mvn -B clean package -DskipTests
 
-# Stage 2: Run the application using Tomcat
+# Stage 2: Run using Tomcat
 FROM tomcat:10.1-jdk17-temurin
 
 RUN rm -rf /usr/local/tomcat/webapps/*
@@ -18,4 +18,4 @@ COPY --from=build /app/target/secure-login-system.war /usr/local/tomcat/webapps/
 
 EXPOSE 10000
 
-CMD ["sh", "-c", "sed -i \"s/port=\\\"8080\\\"/port=\\\"${PORT:-10000}\\\"/\" /usr/local/tomcat/conf/server.xml && catalina.sh run"]
+CMD ["sh", "-c", "sed -i 's/port=\"8080\"/port=\"${PORT:-10000}\" address=\"0.0.0.0\"/' /usr/local/tomcat/conf/server.xml && catalina.sh run"]
