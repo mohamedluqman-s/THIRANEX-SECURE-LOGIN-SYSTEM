@@ -5,7 +5,7 @@ A production-structured, cybersecurity-focused Java web application built with *
 ---
 # THIRANEX – Secure Login System
 
-<escape>🚀 **Live Application:** [Open THIRANEX Secure Login System](PASTE_YOUR_RENDER_URL_HERE)</escape>
+<escape>🚀 **Live Application:** [Open THIRANEX Secure Login System](https://thiranex-secure-login-system.onrender.com/login)</escape>
 
 **GitHub Repository:** https://github.com/mohamedluqman-s/THIRANEX-SECURE-LOGIN-SYSTEM
 
