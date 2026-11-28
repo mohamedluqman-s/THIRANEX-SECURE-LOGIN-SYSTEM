@@ -3,6 +3,13 @@
 A production-structured, cybersecurity-focused Java web application built with **Java 17**, **Jakarta Servlets**, **JSP**, **MySQL 8**, **BCrypt**, **HikariCP**, **ZXing**, and **Apache Tomcat 10.1**.
 
 ---
+# THIRANEX – Secure Login System
+
+<escape>🚀 **Live Application:** [Open THIRANEX Secure Login System](PASTE_YOUR_RENDER_URL_HERE)</escape>
+
+**GitHub Repository:** https://github.com/mohamedluqman-s/THIRANEX-SECURE-LOGIN-SYSTEM
+
+
 
 ## Project Overview
 
