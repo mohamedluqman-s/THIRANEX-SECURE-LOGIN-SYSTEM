@@ -1,0 +1,43 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+*.war
+
+# Java
+*.class
+*.log
+*.jar
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+
+# Local secrets & environment configuration
+src/main/resources/db.properties
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Additional security files
+*.pem
+*.key
+*.p12
+*.jks
+secrets/

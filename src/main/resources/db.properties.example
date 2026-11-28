@@ -1,0 +1,6 @@
+# Copy this file to db.properties and update with your local MySQL credentials,
+# or set environment variables: DB_URL, DB_USER, DB_PASSWORD, APP_DEV_MODE
+db.url=jdbc:mysql://localhost:3306/secure_login_system?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=
+app.devMode=true
