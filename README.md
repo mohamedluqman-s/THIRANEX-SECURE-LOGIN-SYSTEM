@@ -176,3 +176,11 @@ Output: `target/secure-login-system.war`
 - Jakarta Mail (SMTP) integration for production password reset email delivery.
 - Single-use 2FA backup recovery codes.
 - User-facing security audit log in the dashboard.
+
+- ## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### User Dashboard
+![User Dashboard](screenshots/dashboard.png)
