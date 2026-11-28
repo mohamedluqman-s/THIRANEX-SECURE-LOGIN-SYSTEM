@@ -177,7 +177,7 @@ Output: `target/secure-login-system.war`
 - Single-use 2FA backup recovery codes.
 - User-facing security audit log in the dashboard.
 
-- ## Application Screenshots
+## Application Screenshots
 
 ### Login Page
 ![Login Page](screenshots/login.png)
