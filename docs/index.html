@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THIRANEX | Secure Login System</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#07111f;color:#eaf2ff;line-height:1.6}
+header{padding:24px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #20334a}
+.logo{font-size:25px;font-weight:bold;color:#38bdf8;letter-spacing:2px}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:22px}
+.hero{text-align:center;padding:105px 20px 90px;background:radial-gradient(ellipse at top,#12345a,#07111f 70%)}
+.tag{color:#38bdf8;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(38px,7vw,68px);margin:18px 0}
+h1 span{color:#38bdf8}
+.hero p{max-width:680px;margin:0 auto;color:#b8c8dc;font-size:17px}
+.btn{display:inline-block;margin:28px 8px 0;padding:13px 24px;border-radius:7px;background:#0284c7;color:white;text-decoration:none;font-weight:bold}
+.btn.secondary{background:transparent;border:1px solid #38bdf8}
+section{padding:65px 8%;text-align:center}
+h2{font-size:30px;margin-bottom:12px}
+.sub{color:#94a3b8;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#101f32;border:1px solid #243b55;border-radius:12px;padding:25px;text-align:left}
+.card h3{color:#38bdf8;margin-bottom:10px}
+.card p{color:#b8c8dc;font-size:14px}
+.about{max-width:800px;margin:auto;color:#b8c8dc}
+footer{text-align:center;padding:25px;border-top:1px solid #20334a;color:#94a3b8;font-size:13px}
+@media(max-width:600px){header{flex-direction:column;gap:12px}nav a{margin:0 8px}.hero{padding-top:75px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">THIRANEX</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag">CYBERSECURITY PROJECT</div>
+  <h1>THIRANEX <span>SECURE LOGIN</span></h1>
+  <p>A Java-based authentication project designed to demonstrate secure account registration, password protection, session management and two-factor authentication.</p>
+  <a class="btn" href="https://github.com/mohamedluqman-s/THIRANEX-SECURE-LOGIN-SYSTEM">View Source Code</a>
+  <a class="btn secondary" href="#features">Explore Features</a>
+</section>
+
+<section id="features">
+  <h2>Security Features</h2>
+  <p class="sub">Authentication and account protection technologies</p>
+  <div class="cards">
+    <div class="card">
+      <h3>BCrypt Password Hashing</h3>
+      <p>Uses BCrypt to securely hash passwords instead of storing plain-text passwords.</p>
+    </div>
+    <div class="card">
+      <h3>Two-Factor Authentication</h3>
+      <p>Supports time-based one-time passwords (TOTP) as an additional authentication factor.</p>
+    </div>
+    <div class="card">
+      <h3>Session Management</h3>
+      <p>Demonstrates server-side session handling and logout functionality.</p>
+    </div>
+    <div class="card">
+      <h3>SQL Injection Protection</h3>
+      <p>Uses parameterized database queries to help prevent SQL injection.</p>
+    </div>
+    <div class="card">
+      <h3>Account Protection</h3>
+      <p>Includes login attempt tracking and account lockout functionality.</p>
+    </div>
+    <div class="card">
+      <h3>Java & MySQL</h3>
+      <p>Built using Java, Jakarta Servlets, JSP, MySQL, Maven and Apache Tomcat.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About THIRANEX</h2>
+  <p class="about">THIRANEX is an educational cybersecurity project demonstrating how secure authentication workflows can be developed using Java web technologies and a relational database.</p>
+  <a class="btn" href="https://github.com/mohamedluqman-s/THIRANEX-SECURE-LOGIN-SYSTEM">Explore on GitHub</a>
+</section>
+</main>
+
+<footer>
+  © 2026 THIRANEX | Secure Login System | Educational Project
+</footer>
+</body>
+</html>
